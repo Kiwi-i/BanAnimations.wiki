@@ -1,24 +1,24 @@
 # GWEN
-https://gfycat.com/weepycarefulamericanblackvulture
+![GWEN animation demo](https://gfycat.com/weepycarefulamericanblackvulture)
 # CAGE
-https://gfycat.com/remorsefuldeterminediriomotecat
+![Cage animation demo](https://gfycat.com/remorsefuldeterminediriomotecat)
 # CARFALL
-https://gfycat.com/snoopyfewatlanticridleyturtle
+![Carfall animation demo](https://gfycat.com/snoopyfewatlanticridleyturtle)
 # EXPLODE
-https://gfycat.com/plumpdeadlyconure
+![Explode animation demo](https://gfycat.com/plumpdeadlyconure)
 # FREEZE 
-https://gfycat.com/jollycompetentbellsnake
+![Freeze animation demo](https://gfycat.com/jollycompetentbellsnake)
 # LIGHTNING
-https://gfycat.com/optimisticartisticbug
+![Lightning animation demo](https://gfycat.com/optimisticartisticbug)
 # METEOR
-https://gfycat.com/firstinsistentbee
+![Meteor animation demo](https://gfycat.com/firstinsistentbee)
 # PIG
-https://gfycat.com/eagerslimindianjackal
+![Pig animation demo](https://gfycat.com/eagerslimindianjackal)
 # SNAPTRAP
-https://gfycat.com/cavernousapprehensiveconch
+![Snaptrap animation demo](https://gfycat.com/cavernousapprehensiveconch)
 # SPIT
-https://gfycat.com/complicateddeafeningamericanalligator
+![Spit animation demo](https://gfycat.com/complicateddeafeningamericanalligator)
 # SWORDFALL
-https://gfycat.com/pastelclearcutkouprey
+![Swordfall animation demo](https://gfycat.com/pastelclearcutkouprey)
 # YINYANG
-https://gfycat.com/colorlessastonishingamericanbulldog
+![Yinyang animation demo](https://gfycat.com/colorlessastonishingamericanbulldog)
